@@ -1,1 +1,1 @@
-Welcome to the Samples wiki!
+hackerone https://hackerone.com/juno_hacker
